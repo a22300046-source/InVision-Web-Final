@@ -1,0 +1,18 @@
+COTIZACIÓN DEL SITIO WEB INVISION
+
+Cliente: InVision
+Tipo de sitio: Página web empresarial responsiva con API
+Fecha: Junio 2026
+
+DESGLOSE:
+1. Diseño de interfaz responsiva: $1,500 MXN
+2. Maquetación HTML/CSS/Bootstrap: $1,800 MXN
+3. Catálogo de servicios: $900 MXN
+4. Inicio y cierre de sesión: $1,000 MXN
+5. Formulario de encuesta: $800 MXN
+6. API REST con Vercel Functions: $1,300 MXN
+7. Mapa de ubicación y footer con páginas hermanas: $700 MXN
+8. Pruebas responsive y ajustes finales: $900 MXN
+9. Reporte, wireframes y capturas: $800 MXN
+
+TOTAL ESTIMADO: $9,700 MXN

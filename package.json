@@ -1,0 +1,10 @@
+{
+  "name": "invision-web-final-vercel",
+  "version": "1.0.0",
+  "description": "Sitio final de InVision con framework Bootstrap y API para Vercel",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

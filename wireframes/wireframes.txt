@@ -1,0 +1,28 @@
+WIREFRAMES DEL SITIO INVISION
+
+1. Página principal:
+[Navbar con logo] 
+[Hero con nombre de empresa + botón + tarjeta visual]
+[Footer con páginas hermanas]
+
+2. Sobre nosotros:
+[Título]
+[Descripción empresa]
+[Misión, visión y valores]
+
+3. Catálogo:
+[API carga tarjetas de servicios]
+[Cámara IA] [Audio guía] [Historial] [Orientación]
+
+4. Login:
+[Usuario] [Contraseña]
+[Iniciar sesión] [Cerrar sesión]
+
+5. Encuesta:
+[Nombre] [Calificación]
+[Comentario]
+[Enviar a API]
+
+6. API:
+[Botón probar API]
+[Respuesta JSON]
